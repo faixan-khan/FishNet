@@ -16,7 +16,7 @@ We present FishNet, a comprehensive benchmark for large-scale aquatic species re
 To download the required files, follow these steps:
 
 1. **Image Files:**
-   All the images can be found [here.](https://drive.google.com/file/d/1mqLoap9QIVGYaPJ7T_KSBfLxJOg2yFY3/view?usp=sharing)
+   All the images can be found [here.](https://waga.s3.amazonaws.com/specie_level.zip)
 
    Change ```args.data_root``` in ```main.py``` file to YOUR_PATH.
 
